@@ -1,0 +1,678 @@
+[
+  {
+    "chunk_index": 1,
+    "total_chunks": 2,
+    "sample_count": 20,
+    "titles": [
+      "AI 时代的中欧产业重构与合作：建交 51 周年新起点，共探双向共赢新路径",
+      "零门槛AI生成赛道再添新玩家，“灵珠”平台开启第一次内测",
+      "混元大模型加持！揭秘 AI 时代的 SQL 自动调优核心方案",
+      "TDSQL-C 核心技术突破：AI 加持下的 Serverless 智能化弹性四层架构解析",
+      "“开源已死”？怕被 OpenAI 和 Mythos 把代码挖成筛子，4 万 Star 项目突然闭源！",
+      "英特尔：CPU的痛就像送外卖",
+      "谁能通过真实世界考验？ATEC2026发起具身智能“图灵测试”",
+      "国内三大头部AI 工具平台上架支付宝支付集成Skill，助“好想法”轻松“收到钱”",
+      "Mythos架构被22岁小伙“逆推”开源了！MoE和注意力借鉴DeepSeek",
+      "Scoop: NSA using Anthropic's Mythos despite Defense Department blacklist",
+      "20亿美金苏度科技具身首秀即大招！0真机数据，zero-shot，跑出98%首次抓取成功率",
+      "Chinese tech workers are starting to train their AI doubles–and pushing back",
+      "OpenAI’s existential questions",
+      "The 12-month window",
+      "Palantir posts mini-manifesto denouncing inclusivity and ‘regressive’ cultures",
+      "TechCrunch Mobility: Uber enters its assetmaxxing era",
+      "Tesla brings its robotaxi service to Dallas and Houston",
+      "7 ways to travel smarter this summer, with help from Google",
+      "Introducing GPT-Rosalind for life sciences research",
+      "A new way to explore the web with AI Mode in Chrome"
+    ],
+    "chunk_summary": "本分片包含20条AI行业新闻，涵盖模型发布、市场动态、合作、安全、政策等多个领域。核心事件包括：Anthropic的Mythos模型引发安全争议（NSA使用）和开源/闭源讨论；具身智能领域取得进展（苏度科技Sudo R1、特斯拉Robotaxi、ATEC2026测试）；多款新模型/应用发布（GPT-Rosalind、混元大模型SQL调优、英特尔AI高静本Plus）；以及关于AI代理替代人力、开源生态、中欧合作等市场与政策讨论。",
+    "hotspot_candidates": [
+      {
+        "news_id": "google_news_005",
+        "title": "Scoop: NSA using Anthropic's Mythos despite Defense Department blacklist",
+        "hot_score": 85.0,
+        "reason": "涉及国家安全机构（NSA）与国防部黑名单的矛盾使用，安全风险高，涉及重要公司Anthropic和热门模型Mythos，事件重要性突出。",
+        "event_type": "security",
+        "main_topic": "ai_security",
+        "source": "Google News",
+        "score_breakdown": {
+          "event_importance": 35.0,
+          "source_authority": 15.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 20.0
+        }
+      },
+      {
+        "news_id": "qbitai_004",
+        "title": "Mythos架构被22岁小伙“逆推”开源了！MoE和注意力借鉴DeepSeek",
+        "hot_score": 78.0,
+        "reason": "热门模型Mythos架构被逆向工程并开源，涉及Anthropic/Claude，事件具有技术争议性和传播性，重要性高。",
+        "event_type": "model_release",
+        "main_topic": "model_release",
+        "source": "量子位",
+        "score_breakdown": {
+          "event_importance": 30.0,
+          "source_authority": 15.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 18.0
+        }
+      },
+      {
+        "news_id": "infoq_ai_005",
+        "title": "“开源已死”？怕被 OpenAI 和 Mythos 把代码挖成筛子，4 万 Star 项目突然闭源！",
+        "hot_score": 75.0,
+        "reason": "涉及开源与闭源的重大行业争议，提及OpenAI和Mythos，有具体数字（4万Star），反映生态潜在风险，重要性高。",
+        "event_type": "market",
+        "main_topic": "market",
+        "source": "InfoQ AI",
+        "score_breakdown": {
+          "event_importance": 30.0,
+          "source_authority": 15.0,
+          "numeric_signal": 10.0,
+          "impact_scope": 15.0,
+          "timeliness": 5.0
+        }
+      },
+      {
+        "news_id": "google_news_002",
+        "title": "Introducing GPT-Rosalind for life sciences research",
+        "hot_score": 73.0,
+        "reason": "OpenAI发布面向生命科学研究的专用模型GPT-Rosalind，属于重要模型发布，应用领域明确，重要性评分高。",
+        "event_type": "model_release",
+        "main_topic": "ai_application",
+        "source": "Google News",
+        "score_breakdown": {
+          "event_importance": 30.0,
+          "source_authority": 15.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 13.0
+        }
+      },
+      {
+        "news_id": "qbitai_005",
+        "title": "20亿美金苏度科技具身首秀即大招！0真机数据，zero-shot，跑出98%首次抓取成功率",
+        "hot_score": 72.0,
+        "reason": "具身智能领域重要发布，有具体数字信号（20亿美金、98%成功率、0真机数据），技术突破性强，重要性较高。",
+        "event_type": "model_release",
+        "main_topic": "embodied_ai",
+        "source": "量子位",
+        "score_breakdown": {
+          "event_importance": 25.0,
+          "source_authority": 15.0,
+          "numeric_signal": 15.0,
+          "impact_scope": 15.0,
+          "timeliness": 2.0
+        }
+      },
+      {
+        "news_id": "techcrunch_ai_001",
+        "title": "OpenAI’s existential questions",
+        "hot_score": 70.0,
+        "reason": "讨论OpenAI的生存性问题和收购，涉及行业头部公司，重要性评分高，反映公司战略层面动态。",
+        "event_type": "market",
+        "main_topic": "market",
+        "source": "TechCrunch AI",
+        "score_breakdown": {
+          "event_importance": 30.0,
+          "source_authority": 15.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 10.0
+        }
+      },
+      {
+        "news_id": "infoq_ai_003",
+        "title": "混元大模型加持！揭秘 AI 时代的 SQL 自动调优核心方案",
+        "hot_score": 68.0,
+        "reason": "大模型（混元）在具体技术领域（SQL调优）的应用发布，有明确产品化方向，重要性评分高，带来机会信号。",
+        "event_type": "model_release",
+        "main_topic": "model_release",
+        "source": "InfoQ AI",
+        "score_breakdown": {
+          "event_importance": 30.0,
+          "source_authority": 15.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 8.0
+        }
+      },
+      {
+        "news_id": "techcrunch_ai_003",
+        "title": "Palantir posts mini-manifesto denouncing inclusivity and ‘regressive’ cultures",
+        "hot_score": 65.0,
+        "reason": "涉及AI政策与意识形态争议，公司（Palantir）发布宣言，可能引发合规与市场风险，重要性较高。",
+        "event_type": "policy",
+        "main_topic": "ai_policy",
+        "source": "TechCrunch AI",
+        "score_breakdown": {
+          "event_importance": 25.0,
+          "source_authority": 15.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 10.0
+        }
+      }
+    ],
+    "trend_signals": [
+      "具身智能（Embodied AI）加速落地与测试（苏度Sudo R1、特斯拉Robotaxi、ATEC2026图灵测试）。",
+      "大模型向垂直领域深度应用（生命科学GPT-Rosalind、数据库SQL自动调优）。",
+      "开源与闭源生态冲突加剧（项目因大公司压力闭源，同时有逆向工程开源）。",
+      "AI代理（Agent）引发职场替代与伦理讨论（员工训练AI替身）。"
+    ],
+    "risk_signals": [
+      "安全风险：NSA被曝使用国防部黑名单上的Anthropic Mythos模型，暴露监管与使用矛盾。",
+      "政策与合规风险：Palantir发布反包容性宣言，可能加剧文化对立并影响企业合规环境。",
+      "生态风险：明星开源项目因担心被OpenAI/Mythos等挖角而突然闭源，冲击开源协作信任。"
+    ],
+    "opportunity_signals": [
+      "商业化机会：AI支付集成（支付宝Skill）降低开发者变现门槛；AI旅行助手（Google）等应用场景拓展。",
+      "技术突破机会：具身智能实现高成功率zero-shot抓取；大模型驱动数据库等基础设施智能化。",
+      "合作机会：中欧产业重构与合作在AI时代迎来新起点，探索双向共赢。"
+    ],
+    "notable_numbers": [
+      "4万Star：一个开源项目在闭源前的星标数，反映其流行度。",
+      "98%：苏度科技具身模型Sudo R1的首次抓取成功率。",
+      "20亿美金：苏度科技的具身智能相关融资或估值。",
+      "0真机数据：Sudo R1模型训练所声称的不需要真实机器人数据。"
+    ],
+    "raw_response": {
+      "chunk_summary": "本分片包含20条AI行业新闻，涵盖模型发布、市场动态、合作、安全、政策等多个领域。核心事件包括：Anthropic的Mythos模型引发安全争议（NSA使用）和开源/闭源讨论；具身智能领域取得进展（苏度科技Sudo R1、特斯拉Robotaxi、ATEC2026测试）；多款新模型/应用发布（GPT-Rosalind、混元大模型SQL调优、英特尔AI高静本Plus）；以及关于AI代理替代人力、开源生态、中欧合作等市场与政策讨论。",
+      "hotspot_candidates": [
+        {
+          "news_id": "google_news_005",
+          "title": "Scoop: NSA using Anthropic's Mythos despite Defense Department blacklist",
+          "source": "Google News",
+          "event_type": "security",
+          "main_topic": "ai_security",
+          "hot_score": 85,
+          "reason": "涉及国家安全机构（NSA）与国防部黑名单的矛盾使用，安全风险高，涉及重要公司Anthropic和热门模型Mythos，事件重要性突出。",
+          "score_breakdown": {
+            "event_importance": 35,
+            "source_authority": 15,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 20
+          }
+        },
+        {
+          "news_id": "qbitai_004",
+          "title": "Mythos架构被22岁小伙“逆推”开源了！MoE和注意力借鉴DeepSeek",
+          "source": "量子位",
+          "event_type": "model_release",
+          "main_topic": "model_release",
+          "hot_score": 78,
+          "reason": "热门模型Mythos架构被逆向工程并开源，涉及Anthropic/Claude，事件具有技术争议性和传播性，重要性高。",
+          "score_breakdown": {
+            "event_importance": 30,
+            "source_authority": 15,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 18
+          }
+        },
+        {
+          "news_id": "infoq_ai_005",
+          "title": "“开源已死”？怕被 OpenAI 和 Mythos 把代码挖成筛子，4 万 Star 项目突然闭源！",
+          "source": "InfoQ AI",
+          "event_type": "market",
+          "main_topic": "market",
+          "hot_score": 75,
+          "reason": "涉及开源与闭源的重大行业争议，提及OpenAI和Mythos，有具体数字（4万Star），反映生态潜在风险，重要性高。",
+          "score_breakdown": {
+            "event_importance": 30,
+            "source_authority": 15,
+            "numeric_signal": 10,
+            "impact_scope": 15,
+            "timeliness": 5
+          }
+        },
+        {
+          "news_id": "google_news_002",
+          "title": "Introducing GPT-Rosalind for life sciences research",
+          "source": "Google News",
+          "event_type": "model_release",
+          "main_topic": "ai_application",
+          "hot_score": 73,
+          "reason": "OpenAI发布面向生命科学研究的专用模型GPT-Rosalind，属于重要模型发布，应用领域明确，重要性评分高。",
+          "score_breakdown": {
+            "event_importance": 30,
+            "source_authority": 15,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 13
+          }
+        },
+        {
+          "news_id": "qbitai_005",
+          "title": "20亿美金苏度科技具身首秀即大招！0真机数据，zero-shot，跑出98%首次抓取成功率",
+          "source": "量子位",
+          "event_type": "model_release",
+          "main_topic": "embodied_ai",
+          "hot_score": 72,
+          "reason": "具身智能领域重要发布，有具体数字信号（20亿美金、98%成功率、0真机数据），技术突破性强，重要性较高。",
+          "score_breakdown": {
+            "event_importance": 25,
+            "source_authority": 15,
+            "numeric_signal": 15,
+            "impact_scope": 15,
+            "timeliness": 2
+          }
+        },
+        {
+          "news_id": "techcrunch_ai_001",
+          "title": "OpenAI’s existential questions",
+          "source": "TechCrunch AI",
+          "event_type": "market",
+          "main_topic": "market",
+          "hot_score": 70,
+          "reason": "讨论OpenAI的生存性问题和收购，涉及行业头部公司，重要性评分高，反映公司战略层面动态。",
+          "score_breakdown": {
+            "event_importance": 30,
+            "source_authority": 15,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 10
+          }
+        },
+        {
+          "news_id": "infoq_ai_003",
+          "title": "混元大模型加持！揭秘 AI 时代的 SQL 自动调优核心方案",
+          "source": "InfoQ AI",
+          "event_type": "model_release",
+          "main_topic": "model_release",
+          "hot_score": 68,
+          "reason": "大模型（混元）在具体技术领域（SQL调优）的应用发布，有明确产品化方向，重要性评分高，带来机会信号。",
+          "score_breakdown": {
+            "event_importance": 30,
+            "source_authority": 15,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 8
+          }
+        },
+        {
+          "news_id": "techcrunch_ai_003",
+          "title": "Palantir posts mini-manifesto denouncing inclusivity and ‘regressive’ cultures",
+          "source": "TechCrunch AI",
+          "event_type": "policy",
+          "main_topic": "ai_policy",
+          "hot_score": 65,
+          "reason": "涉及AI政策与意识形态争议，公司（Palantir）发布宣言，可能引发合规与市场风险，重要性较高。",
+          "score_breakdown": {
+            "event_importance": 25,
+            "source_authority": 15,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 10
+          }
+        }
+      ],
+      "trend_signals": [
+        "具身智能（Embodied AI）加速落地与测试（苏度Sudo R1、特斯拉Robotaxi、ATEC2026图灵测试）。",
+        "大模型向垂直领域深度应用（生命科学GPT-Rosalind、数据库SQL自动调优）。",
+        "开源与闭源生态冲突加剧（项目因大公司压力闭源，同时有逆向工程开源）。",
+        "AI代理（Agent）引发职场替代与伦理讨论（员工训练AI替身）。"
+      ],
+      "risk_signals": [
+        "安全风险：NSA被曝使用国防部黑名单上的Anthropic Mythos模型，暴露监管与使用矛盾。",
+        "政策与合规风险：Palantir发布反包容性宣言，可能加剧文化对立并影响企业合规环境。",
+        "生态风险：明星开源项目因担心被OpenAI/Mythos等挖角而突然闭源，冲击开源协作信任。"
+      ],
+      "opportunity_signals": [
+        "商业化机会：AI支付集成（支付宝Skill）降低开发者变现门槛；AI旅行助手（Google）等应用场景拓展。",
+        "技术突破机会：具身智能实现高成功率zero-shot抓取；大模型驱动数据库等基础设施智能化。",
+        "合作机会：中欧产业重构与合作在AI时代迎来新起点，探索双向共赢。"
+      ],
+      "notable_numbers": [
+        "4万Star：一个开源项目在闭源前的星标数，反映其流行度。",
+        "98%：苏度科技具身模型Sudo R1的首次抓取成功率。",
+        "20亿美金：苏度科技的具身智能相关融资或估值。",
+        "0真机数据：Sudo R1模型训练所声称的不需要真实机器人数据。"
+      ]
+    }
+  },
+  {
+    "chunk_index": 2,
+    "total_chunks": 2,
+    "sample_count": 20,
+    "titles": [
+      "New ways to create personalized images in the Gemini app",
+      "Introducing Claude Opus 4.7",
+      "Codex for (almost) everything",
+      "Anthropic’s Nuclear Bomb",
+      "Why having “humans in the loop” in an AI war is an illusion",
+      "Introducing GPT-Rosalind for life sciences research",
+      "Accelerating the cyber defense ecosystem that protects us all",
+      "Training and Finetuning Multimodal Embedding & Reranker Models with Sentence Transformers",
+      "Gemini 3.1 Flash TTS: the next generation of expressive AI speech",
+      "The next evolution of the Agents SDK",
+      "Meet HoloTab by HCompany. Your AI browser companion.",
+      "Like Anthropic, OpenAI Will Share Latest Technology Only With Trusted Companies",
+      "Turn your best AI prompts into one-click tools in Chrome",
+      "Trusted access for the next era of cyber defense",
+      "Want to understand the current state of AI? Check out these charts.",
+      "Constellations",
+      "Multimodal Embedding & Reranker Models with Sentence Transformers",
+      "Welcome Gemma 4: Frontier multimodal intelligence on device",
+      "Granite 4.0 3B Vision: Compact Multimodal Intelligence for Enterprise Documents",
+      "AI benchmarks are broken. Here’s what we need instead."
+    ],
+    "chunk_summary": "本分片新闻集中于2026年4月9日至16日，主要涵盖AI模型发布、产品更新、市场动态和安全议题。OpenAI、Google和Anthropic是核心公司，发布了包括GPT-Rosalind、Codex应用更新、Gemini 3.1 Flash TTS、Claude Opus 4.7在内的多项重要模型与产品。同时，出现了关于AI在网络安全（OpenAI的GPT-5.4-Cyber）和军事应用（Anthropic与五角大楼法律纠纷）的深度讨论。市场方面，有多模态模型进展（如Hugging Face的Gemma 4）和行业分析（如AI基准问题）的报道。整体呈现技术快速迭代与商业化、安全化并行的趋势。",
+    "hotspot_candidates": [
+      {
+        "news_id": "openai_blog_002",
+        "title": "Introducing GPT-Rosalind for life sciences research",
+        "hot_score": 90.0,
+        "reason": "OpenAI官方发布前沿推理模型GPT-Rosalind，专注于加速药物发现、基因组学分析等生命科学研究，具有明确的商业应用前景和重要科学价值。",
+        "event_type": "model_release",
+        "main_topic": "reasoning_model",
+        "source": "OpenAI Blog",
+        "score_breakdown": {
+          "event_importance": 35.0,
+          "source_authority": 20.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 20.0
+        }
+      },
+      {
+        "news_id": "openai_blog_003",
+        "title": "Accelerating the cyber defense ecosystem that protects us all",
+        "hot_score": 88.0,
+        "reason": "OpenAI推出网络安全可信访问计划，涉及专用模型GPT-5.4-Cyber和1000万美元API资助，事件涉及全球网络安全防御，重要性高且包含具体数字信号。",
+        "event_type": "security",
+        "main_topic": "ai_application",
+        "source": "OpenAI Blog",
+        "score_breakdown": {
+          "event_importance": 35.0,
+          "source_authority": 20.0,
+          "numeric_signal": 15.0,
+          "impact_scope": 15.0,
+          "timeliness": 3.0
+        }
+      },
+      {
+        "news_id": "openai_blog_005",
+        "title": "Trusted access for the next era of cyber defense",
+        "hot_score": 85.0,
+        "reason": "OpenAI扩展其网络安全可信访问计划，引入GPT-5.4-Cyber模型并加强保障措施，是前一条安全新闻的延续和深化，凸显AI安全领域的重要动态。",
+        "event_type": "security",
+        "main_topic": "ai_security",
+        "source": "OpenAI Blog",
+        "score_breakdown": {
+          "event_importance": 35.0,
+          "source_authority": 20.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 15.0
+        }
+      },
+      {
+        "news_id": "mit_technology_review_002",
+        "title": "Why having “humans in the loop” in an AI war is an illusion",
+        "hot_score": 78.0,
+        "reason": "知名媒体深度报道Anthropic与五角大楼关于AI用于战争的法律纠纷，触及AI伦理、军事应用的紧迫议题，影响范围广且重要性高。",
+        "event_type": "market",
+        "main_topic": "market",
+        "source": "MIT Technology Review",
+        "score_breakdown": {
+          "event_importance": 30.0,
+          "source_authority": 15.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 18.0
+        }
+      },
+      {
+        "news_id": "google_blog_ai_004",
+        "title": "Gemini 3.1 Flash TTS: the next generation of expressive AI speech",
+        "hot_score": 75.0,
+        "reason": "Google官方发布新一代表达性AI语音模型Gemini 3.1 Flash TTS，是重要模型迭代，涉及核心产品线。",
+        "event_type": "model_release",
+        "main_topic": "model_release",
+        "source": "Google Blog AI",
+        "score_breakdown": {
+          "event_importance": 30.0,
+          "source_authority": 20.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 10.0
+        }
+      },
+      {
+        "news_id": "openai_blog_001",
+        "title": "Codex for (almost) everything",
+        "hot_score": 73.0,
+        "reason": "OpenAI对Codex应用进行重大更新，新增计算机使用、应用内浏览、图像生成等功能，旨在加速开发者工作流，是重要的产品生态扩展。",
+        "event_type": "product_update",
+        "main_topic": "multimodal",
+        "source": "OpenAI Blog",
+        "score_breakdown": {
+          "event_importance": 30.0,
+          "source_authority": 20.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 8.0
+        }
+      },
+      {
+        "news_id": "openai_blog_004",
+        "title": "The next evolution of the Agents SDK",
+        "hot_score": 70.0,
+        "reason": "OpenAI更新Agents SDK，引入原生沙箱执行和模型原生工具，帮助开发者构建安全、长期运行的智能体，是AI智能体开发基础设施的重要进展。",
+        "event_type": "product_update",
+        "main_topic": "agent",
+        "source": "OpenAI Blog",
+        "score_breakdown": {
+          "event_importance": 30.0,
+          "source_authority": 20.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 5.0
+        }
+      },
+      {
+        "news_id": "google_news_004",
+        "title": "Like Anthropic, OpenAI Will Share Latest Technology Only With Trusted Companies",
+        "hot_score": 68.0,
+        "reason": "报道OpenAI和Anthropic两大领先公司采取相似策略，仅与受信任公司分享最新技术，反映了AI巨头在技术扩散与安全控制之间的战略选择，是重要的行业风向。",
+        "event_type": "market",
+        "main_topic": "market",
+        "source": "Google News",
+        "score_breakdown": {
+          "event_importance": 30.0,
+          "source_authority": 10.0,
+          "numeric_signal": 0.0,
+          "impact_scope": 15.0,
+          "timeliness": 13.0
+        }
+      }
+    ],
+    "trend_signals": [
+      "AI模型持续向垂直领域深化，特别是在生命科学（GPT-Rosalind）和网络安全（GPT-5.4-Cyber）领域发布专用模型。",
+      "多模态能力成为产品升级标配，如Codex应用新增图像生成，Hugging Face社区持续推出多模态嵌入和重排序模型。",
+      "AI智能体（Agent）开发工具（如OpenAI Agents SDK）持续迭代，强调安全沙箱和长期运行能力。",
+      "领先AI公司（OpenAI, Anthropic）采取“可信访问”策略，严格控制前沿技术的分享范围。",
+      "AI在敏感领域（如网络安全、军事应用）的部署引发广泛关注和讨论，涉及法律与伦理问题。"
+    ],
+    "risk_signals": [
+      "OpenAI的网络安全可信访问计划及专用模型GPT-5.4-Cyber的发布，事件本身涉及安全、攻击面或系统滥用风险，需持续跟踪。",
+      "Anthropic与五角大楼就AI用于战争的法律纠纷，凸显AI军事化应用的潜在风险和伦理挑战。",
+      "OpenAI和Anthropic仅与受信任公司分享最新技术的策略，可能加剧技术垄断和访问不平等风险。"
+    ],
+    "opportunity_signals": [
+      "OpenAI发布GPT-Rosalind为生命科学研究（药物发现、基因组学）带来明确的加速工具和商业化机会。",
+      "OpenAI Codex应用、Agents SDK的更新，以及Google将AI提示转化为Chrome一键工具的功能，为开发者生态和生产力提升创造新机会。",
+      "Google Gemini 3.1 Flash TTS（语音）和个性化图像生成功能，展示了AI在创意和媒体内容生成方面的应用潜力。",
+      "MIT Technology Review关于AI基准问题的讨论，指出了评估体系创新的潜在机会。"
+    ],
+    "notable_numbers": [
+      "1000万美元：OpenAI为其网络安全可信访问计划提供的API资助金额（news_id: openai_blog_003）。",
+      "3B：Hugging Face发布的Granite 4.0 Vision模型的参数量（news_id: hugging_face_blog_005）。",
+      "5.4：OpenAI发布的网络安全专用模型版本号GPT-5.4-Cyber（news_id: openai_blog_003, openai_blog_005）。",
+      "4.7：Anthropic发布的Claude Opus模型版本号（news_id: google_news_001）。",
+      "3.1：Google发布的Gemini Flash TTS模型版本号（news_id: google_blog_ai_004）。"
+    ],
+    "raw_response": {
+      "chunk_summary": "本分片新闻集中于2026年4月9日至16日，主要涵盖AI模型发布、产品更新、市场动态和安全议题。OpenAI、Google和Anthropic是核心公司，发布了包括GPT-Rosalind、Codex应用更新、Gemini 3.1 Flash TTS、Claude Opus 4.7在内的多项重要模型与产品。同时，出现了关于AI在网络安全（OpenAI的GPT-5.4-Cyber）和军事应用（Anthropic与五角大楼法律纠纷）的深度讨论。市场方面，有多模态模型进展（如Hugging Face的Gemma 4）和行业分析（如AI基准问题）的报道。整体呈现技术快速迭代与商业化、安全化并行的趋势。",
+      "hotspot_candidates": [
+        {
+          "news_id": "openai_blog_002",
+          "title": "Introducing GPT-Rosalind for life sciences research",
+          "source": "OpenAI Blog",
+          "event_type": "model_release",
+          "main_topic": "reasoning_model",
+          "hot_score": 90,
+          "reason": "OpenAI官方发布前沿推理模型GPT-Rosalind，专注于加速药物发现、基因组学分析等生命科学研究，具有明确的商业应用前景和重要科学价值。",
+          "score_breakdown": {
+            "event_importance": 35,
+            "source_authority": 20,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 20
+          }
+        },
+        {
+          "news_id": "openai_blog_003",
+          "title": "Accelerating the cyber defense ecosystem that protects us all",
+          "source": "OpenAI Blog",
+          "event_type": "security",
+          "main_topic": "ai_application",
+          "hot_score": 88,
+          "reason": "OpenAI推出网络安全可信访问计划，涉及专用模型GPT-5.4-Cyber和1000万美元API资助，事件涉及全球网络安全防御，重要性高且包含具体数字信号。",
+          "score_breakdown": {
+            "event_importance": 35,
+            "source_authority": 20,
+            "numeric_signal": 15,
+            "impact_scope": 15,
+            "timeliness": 3
+          }
+        },
+        {
+          "news_id": "openai_blog_005",
+          "title": "Trusted access for the next era of cyber defense",
+          "source": "OpenAI Blog",
+          "event_type": "security",
+          "main_topic": "ai_security",
+          "hot_score": 85,
+          "reason": "OpenAI扩展其网络安全可信访问计划，引入GPT-5.4-Cyber模型并加强保障措施，是前一条安全新闻的延续和深化，凸显AI安全领域的重要动态。",
+          "score_breakdown": {
+            "event_importance": 35,
+            "source_authority": 20,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 15
+          }
+        },
+        {
+          "news_id": "mit_technology_review_002",
+          "title": "Why having “humans in the loop” in an AI war is an illusion",
+          "source": "MIT Technology Review",
+          "event_type": "market",
+          "main_topic": "market",
+          "hot_score": 78,
+          "reason": "知名媒体深度报道Anthropic与五角大楼关于AI用于战争的法律纠纷，触及AI伦理、军事应用的紧迫议题，影响范围广且重要性高。",
+          "score_breakdown": {
+            "event_importance": 30,
+            "source_authority": 15,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 18
+          }
+        },
+        {
+          "news_id": "google_blog_ai_004",
+          "title": "Gemini 3.1 Flash TTS: the next generation of expressive AI speech",
+          "source": "Google Blog AI",
+          "event_type": "model_release",
+          "main_topic": "model_release",
+          "hot_score": 75,
+          "reason": "Google官方发布新一代表达性AI语音模型Gemini 3.1 Flash TTS，是重要模型迭代，涉及核心产品线。",
+          "score_breakdown": {
+            "event_importance": 30,
+            "source_authority": 20,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 10
+          }
+        },
+        {
+          "news_id": "openai_blog_001",
+          "title": "Codex for (almost) everything",
+          "source": "OpenAI Blog",
+          "event_type": "product_update",
+          "main_topic": "multimodal",
+          "hot_score": 73,
+          "reason": "OpenAI对Codex应用进行重大更新，新增计算机使用、应用内浏览、图像生成等功能，旨在加速开发者工作流，是重要的产品生态扩展。",
+          "score_breakdown": {
+            "event_importance": 30,
+            "source_authority": 20,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 8
+          }
+        },
+        {
+          "news_id": "openai_blog_004",
+          "title": "The next evolution of the Agents SDK",
+          "source": "OpenAI Blog",
+          "event_type": "product_update",
+          "main_topic": "agent",
+          "hot_score": 70,
+          "reason": "OpenAI更新Agents SDK，引入原生沙箱执行和模型原生工具，帮助开发者构建安全、长期运行的智能体，是AI智能体开发基础设施的重要进展。",
+          "score_breakdown": {
+            "event_importance": 30,
+            "source_authority": 20,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 5
+          }
+        },
+        {
+          "news_id": "google_news_004",
+          "title": "Like Anthropic, OpenAI Will Share Latest Technology Only With Trusted Companies",
+          "source": "Google News",
+          "event_type": "market",
+          "main_topic": "market",
+          "hot_score": 68,
+          "reason": "报道OpenAI和Anthropic两大领先公司采取相似策略，仅与受信任公司分享最新技术，反映了AI巨头在技术扩散与安全控制之间的战略选择，是重要的行业风向。",
+          "score_breakdown": {
+            "event_importance": 30,
+            "source_authority": 10,
+            "numeric_signal": 0,
+            "impact_scope": 15,
+            "timeliness": 13
+          }
+        }
+      ],
+      "trend_signals": [
+        "AI模型持续向垂直领域深化，特别是在生命科学（GPT-Rosalind）和网络安全（GPT-5.4-Cyber）领域发布专用模型。",
+        "多模态能力成为产品升级标配，如Codex应用新增图像生成，Hugging Face社区持续推出多模态嵌入和重排序模型。",
+        "AI智能体（Agent）开发工具（如OpenAI Agents SDK）持续迭代，强调安全沙箱和长期运行能力。",
+        "领先AI公司（OpenAI, Anthropic）采取“可信访问”策略，严格控制前沿技术的分享范围。",
+        "AI在敏感领域（如网络安全、军事应用）的部署引发广泛关注和讨论，涉及法律与伦理问题。"
+      ],
+      "risk_signals": [
+        "OpenAI的网络安全可信访问计划及专用模型GPT-5.4-Cyber的发布，事件本身涉及安全、攻击面或系统滥用风险，需持续跟踪。",
+        "Anthropic与五角大楼就AI用于战争的法律纠纷，凸显AI军事化应用的潜在风险和伦理挑战。",
+        "OpenAI和Anthropic仅与受信任公司分享最新技术的策略，可能加剧技术垄断和访问不平等风险。"
+      ],
+      "opportunity_signals": [
+        "OpenAI发布GPT-Rosalind为生命科学研究（药物发现、基因组学）带来明确的加速工具和商业化机会。",
+        "OpenAI Codex应用、Agents SDK的更新，以及Google将AI提示转化为Chrome一键工具的功能，为开发者生态和生产力提升创造新机会。",
+        "Google Gemini 3.1 Flash TTS（语音）和个性化图像生成功能，展示了AI在创意和媒体内容生成方面的应用潜力。",
+        "MIT Technology Review关于AI基准问题的讨论，指出了评估体系创新的潜在机会。"
+      ],
+      "notable_numbers": [
+        "1000万美元：OpenAI为其网络安全可信访问计划提供的API资助金额（news_id: openai_blog_003）。",
+        "3B：Hugging Face发布的Granite 4.0 Vision模型的参数量（news_id: hugging_face_blog_005）。",
+        "5.4：OpenAI发布的网络安全专用模型版本号GPT-5.4-Cyber（news_id: openai_blog_003, openai_blog_005）。",
+        "4.7：Anthropic发布的Claude Opus模型版本号（news_id: google_news_001）。",
+        "3.1：Google发布的Gemini Flash TTS模型版本号（news_id: google_blog_ai_004）。"
+      ]
+    }
+  }
+]
